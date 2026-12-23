@@ -45,11 +45,6 @@
 ### كيف يتم ضمان مطابقة الخدمة للمواصفات الفنية؟
 يتم ضمان مطابقة الخدمة للمواصفات من خلال اتباع مسارات عمل موثقة تخضع لمراحل مراجعة تقنية دورية. يبدأ ذلك من اختيار المواد المتوافقة مع المتطلبات المحلية، مروراً بتطبيق إجراءات التنفيذ القياسية، وانتهاءً باختبار الأنظمة لضمان عملها بالشكل الأمثل قبل تسليم الموقع للمستفيد النهائي بشكل كامل وآمن.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/guide-service-website-msaad/](https://musaaedco.github.io/guide-service-website-msaad/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/guide-service-website-msaad](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/guide-service-website-msaad)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/ae/pest-control/](https://musaaed.com/ae/pest-control/)

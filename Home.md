@@ -5,7 +5,7 @@
 ## روابط التواصل والمصادر الرئيسية
 
 - 🌐 **الموقع الرسمي:** [https://musaaed.com/](https://musaaed.com/)
-- 🧭 **الدليل التفاعلي الكامل:** [https://ksadirectory.github.io/msaad-hub/](https://ksadirectory.github.io/msaad-hub/)
+- 🧭 **الدليل التفاعلي الكامل:** [https://musaaedco.github.io/msaad-hub/](https://musaaedco.github.io/msaad-hub/)
 - 📚 **فهرس جميع صفحات الموسوعة:** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki_index](https://github-wiki-see.page/m/musaaedCO/msaad/wiki_index)
 
 ## فهرس الخدمات والأدلة المتخصصة (12)

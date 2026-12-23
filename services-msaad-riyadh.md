@@ -52,11 +52,6 @@
 ### هل تتطلب أعمال تنظيف الخزانات ومكافحة الآفات تجهيزات خاصة في أحياء الرياض؟
 تستوجب هذه المهام استخدام مضخات شفط غاطسة، ومطهرات غير سامة مطابقة للمواصفات الصحية، وأدوات رش دقيقة تصل إلى الشقوق الضيقة ومجاري الصرف. ويضمن الالتزام بالمعايير الوقائية حماية مخزون المياه من التلوث البكتيري والحد من انتشار الحشرات الموسمية دون ترك آثار كيميائية ضارة داخل المبنى.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/services-msaad-riyadh/](https://musaaedco.github.io/services-msaad-riyadh/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-msaad-riyadh](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-msaad-riyadh)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/sa/riyadh/](https://musaaed.com/sa/riyadh/)

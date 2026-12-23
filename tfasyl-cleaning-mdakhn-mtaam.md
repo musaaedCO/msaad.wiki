@@ -46,11 +46,6 @@
 ### كم مرة يجب إجراء تنظيف احترافي للمداخن؟
 تحدد وتيرة التنظيف بناءً على كثافة استخدام المطعم ونوع الطهي؛ المطاعم التي تعمل لساعات طويلة وتعتمد على القلي أو الشواء تحتاج إلى تنظيف ربع سنوي أو شهري في حالات الضغط العالي. التهاون في هذه الدورية يزيد من احتمالية حدوث انسدادات حرارية، ويقلل من العمر الافتراضي لأجهزة التهوية بشكل كبير.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/tfasyl-cleaning-mdakhn-mtaam/](https://musaaedco.github.io/tfasyl-cleaning-mdakhn-mtaam/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/tfasyl-cleaning-mdakhn-mtaam](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/tfasyl-cleaning-mdakhn-mtaam)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/sa/chimney-cleaning/](https://musaaed.com/sa/chimney-cleaning/)

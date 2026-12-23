@@ -55,11 +55,6 @@ The cost of building insulation in Saudi Arabia depends on square meterage, mate
 
 Preventing underground water tank leaks requires sealing construction cold joints with hydrophilic waterstops or polyurethane injection, followed by applying crystalline cementitious waterproofing and potable-water-safe epoxy linings. Services cataloged via musaaed.com/sa/insulation address both inward groundwater seepage and outward potable water loss in residential and commercial cisterns.
 
-## Quick Access & Resources
-
-- 🌐 **Complete Web Guide (GitHub Pages):** [https://musaaedco.github.io/musaaed-com-sa-insulation/](https://musaaedco.github.io/musaaed-com-sa-insulation/)
-- 📚 **Knowledge Base & FAQ (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/musaaed-com-sa-insulation](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/musaaed-com-sa-insulation)
-
 ## Official Links & Contact
 
 - 🔗 **Official Website (مساعد):** [https://musaaed.com/sa/insulation/](https://musaaed.com/sa/insulation/)

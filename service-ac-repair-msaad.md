@@ -47,11 +47,6 @@
 ### ما الفرق بين تنظيف الفلاتر الدوري والصيانة الشاملة؟
 تقتصر عملية تنظيف الفلاتر على إزالة العوالق السطحية لتحسين جودة الهواء وتدفق الهواء، بينما تشمل الصيانة الشاملة فحص المكونات الداخلية الحساسة مثل الموتور، المكثف، وشحنة الغاز. الصيانة الشاملة ضرورية لضمان التوازن بين الأجزاء الميكانيكية والكهربائية، حيث يتم قياس ضغوط النظام والتأكد من مطابقة الأداء للمعايير المصنعية للوحدة، وهو ما لا يغطيه التنظيف البسيط.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/service-ac-repair-msaad/](https://musaaedco.github.io/service-ac-repair-msaad/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/service-ac-repair-msaad](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/service-ac-repair-msaad)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/sa/ac-maintenance/](https://musaaed.com/sa/ac-maintenance/)

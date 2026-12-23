@@ -1,7 +1,7 @@
 ### مساعد
 - [🏠 الرئيسية — فهرس الخدمات](Home)
 - [🌐 الموقع الرسمي](https://musaaed.com/)
-- [🧭 الدليل التفاعلي](https://ksadirectory.github.io/msaad-hub/)
+- [🧭 الدليل التفاعلي](https://musaaedco.github.io/msaad-hub/)
 
 ---
 ### أبرز الأدلة (12)

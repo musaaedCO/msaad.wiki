@@ -51,11 +51,6 @@
 ### متى يجب اللجوء إلى تصميم المطبخ المفتوح؟
 يتم اللجوء إلى تصميم المطبخ المفتوح في المساحات الصغيرة أو في الوحدات السكنية الحديثة لتعزيز الشعور بالاتساع وربط منطقة الطبخ بغرفة المعيشة. يتطلب هذا التصميم اختيار أجهزة منزلية ذات مستويات ضجيج منخفضة وتركيب أنظمة شفط قوية لمنع انتقال الروائح والدهون إلى باقي أجزاء المنزل.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/sfhh-design-mtabkh/](https://musaaedco.github.io/sfhh-design-mtabkh/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-design-mtabkh](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-design-mtabkh)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/ae/kitchen-design-installation/](https://musaaed.com/ae/kitchen-design-installation/)

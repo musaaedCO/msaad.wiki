@@ -45,11 +45,6 @@
 ### هل هناك ضمان على قطع الغيار والأعمال المنجزة؟
 تخضع جميع الخدمات والأعمال المنجزة لمعايير ضمان واضحة تعتمد على طبيعة المواد المستخدمة ونوعية الإصلاح التقني. يتم توثيق هذه الضمانات في التقارير النهائية المسلمة للعميل، مما يعزز الثقة في استمرارية الأداء ويضمن جودة التنفيذ وفقاً لمتطلبات الصيانة المعتمدة في الدولة.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/services-msaad-dubai/](https://musaaedco.github.io/services-msaad-dubai/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-msaad-dubai](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-msaad-dubai)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/ae/dubai/](https://musaaed.com/ae/dubai/)

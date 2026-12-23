@@ -54,11 +54,6 @@
 ### كيف يمكن حماية مضخات المياه المنزلية من التلف المتكرر في الأجواء الحارة؟
 يتطلب الحفاظ على كفاءة المضخة توفير مظلة واقية من الشمس والغبار مع تهوية مناسبة، وتركيب جهاز أوتوماتيك أو عوامة كهربائية تمنع تشغيل المضخة عند جفاف الخزان الأرضي. كما يحمي تركيب صمام عدم رجوع عند خط الطرد المحرك من الضغط العكسي ويضمن ثبات التغذية للأدوار العليا.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/services-plumbing-msaad/](https://musaaedco.github.io/services-plumbing-msaad/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-plumbing-msaad](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/services-plumbing-msaad)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/sa/plumbing/](https://musaaed.com/sa/plumbing/)
