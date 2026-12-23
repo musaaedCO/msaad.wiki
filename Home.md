@@ -5,3 +5,4 @@ Welcome to the msaad wiki!
 - [خدمات مساعد في الرياض](services-msaad-riyadh) — [https://musaaed.com/sa/riyadh/](https://musaaed.com/sa/riyadh/)
 - [مساعد الإمارات](msaad-uae) — [https://musaaed.com/ae/](https://musaaed.com/ae/)
 - [صفحة تصميم المطابخ](sfhh-design-mtabkh) — [https://musaaed.com/ae/kitchen-design-installation/](https://musaaed.com/ae/kitchen-design-installation/)
+- [مساعد السعودية](msaad-saudi) — [https://musaaed.com/sa/](https://musaaed.com/sa/)
