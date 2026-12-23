@@ -47,28 +47,11 @@
 ### لماذا تختلف تكلفة كشف التسربات؟
 تتحدد التكلفة بناءً على مساحة المنشأة، عدد نقاط الفحص المطلوبة، وتعقيد مسارات الشبكة داخل الجدران. لا توجد تكلفة ثابتة لأن كل مبنى يمتلك شبكة مياه فريدة، وعملية التشخيص الدقيق تستغرق وقتاً يختلف حسب عمق الأنابيب وطبيعة العزل الموجود فوقها.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/sfhh-leak-detection-msaad/](https://musaaedco.github.io/sfhh-leak-detection-msaad/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-leak-detection-msaad](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/sfhh-leak-detection-msaad)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/sa/water-leak-detection/](https://musaaed.com/sa/water-leak-detection/)
 - 🌐 **صفحة الدليل التفاعلي:** [https://musaaedco.github.io/sfhh-leak-detection-msaad/](https://musaaedco.github.io/sfhh-leak-detection-msaad/)
 - 📦 **مستودع الخدمة على GitHub:** [https://github.com/musaaedCO/sfhh-leak-detection-msaad](https://github.com/musaaedCO/sfhh-leak-detection-msaad)
-
-## أدلة وخدمات ذات صلة
-
-- [مساعد](msaad)
-- [مساعد السعودية](msaad-saudi)
-- [خدمة صيانة المكيفات من مساعد](service-ac-repair-msaad)
-- [خدمات السباكة لدى مساعد](services-plumbing-msaad)
-- [خدمات مساعد في الرياض](services-msaad-riyadh)
-- [مساعد الإمارات](msaad-uae)
-- [دليل الخدمة على موقع مساعد](guide-service-website-msaad)
-- [خدمات مساعد في دبي](services-msaad-dubai)
-
 
 ---
 [🏠 العودة إلى الفهرس الرئيسي للموسوعة](Home)
