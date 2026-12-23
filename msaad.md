@@ -43,28 +43,11 @@
 ### متى يجب طلب صيانة طارئة بدلاً من الصيانة الدورية؟
 يجب طلب الصيانة الطارئة عند حدوث تسريبات مياه تهدد سلامة الأسقف، أو عند وجود أعطال كهربائية واضحة تشمل رائحة احتراق أو انقطاع متكرر للقواطع. الصيانة الدورية هي إجراء وقائي يهدف لرفع كفاءة الأنظمة، بينما تهدف الطوارئ إلى الحفاظ على السلامة العامة والحد من الأضرار الجسيمة التي قد تلحق بالممتلكات حال تأجيل التدخل الفني.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/msaad/](https://musaaedco.github.io/msaad/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/](https://musaaed.com/)
 - 🌐 **صفحة الدليل التفاعلي:** [https://musaaedco.github.io/msaad/](https://musaaedco.github.io/msaad/)
 - 📦 **مستودع الخدمة على GitHub:** [https://github.com/musaaedCO/msaad](https://github.com/musaaedCO/msaad)
-
-## أدلة وخدمات ذات صلة
-
-- [مساعد السعودية](msaad-saudi)
-- [صفحة كشف التسربات في مساعد](sfhh-leak-detection-msaad)
-- [خدمة صيانة المكيفات من مساعد](service-ac-repair-msaad)
-- [خدمات السباكة لدى مساعد](services-plumbing-msaad)
-- [خدمات مساعد في الرياض](services-msaad-riyadh)
-- [مساعد الإمارات](msaad-uae)
-- [دليل الخدمة على موقع مساعد](guide-service-website-msaad)
-- [خدمات مساعد في دبي](services-msaad-dubai)
-
 
 ---
 [🏠 العودة إلى الفهرس الرئيسي للموسوعة](Home)
