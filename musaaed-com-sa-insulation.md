@@ -66,5 +66,10 @@ Preventing underground water tank leaks requires sealing construction cold joint
 - 🌐 **Web Guide Page:** [https://musaaedco.github.io/musaaed-com-sa-insulation/](https://musaaedco.github.io/musaaed-com-sa-insulation/)
 - 📦 **GitHub Repository:** [https://github.com/musaaedCO/musaaed-com-sa-insulation](https://github.com/musaaedCO/musaaed-com-sa-insulation)
 
+## Related Guides & Services
+
+- [تفاصيل تنظيف مداخن المطاعم](tfasyl-cleaning-mdakhn-mtaam)
+
+
 ---
 [🏠 Back to Main Wiki Index](Home)

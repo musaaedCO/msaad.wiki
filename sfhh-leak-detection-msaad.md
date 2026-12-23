@@ -58,5 +58,17 @@
 - 🌐 **صفحة الدليل التفاعلي:** [https://musaaedco.github.io/sfhh-leak-detection-msaad/](https://musaaedco.github.io/sfhh-leak-detection-msaad/)
 - 📦 **مستودع الخدمة على GitHub:** [https://github.com/musaaedCO/sfhh-leak-detection-msaad](https://github.com/musaaedCO/sfhh-leak-detection-msaad)
 
+## أدلة وخدمات ذات صلة
+
+- [مساعد](msaad)
+- [مساعد السعودية](msaad-saudi)
+- [خدمة صيانة المكيفات من مساعد](service-ac-repair-msaad)
+- [خدمات السباكة لدى مساعد](services-plumbing-msaad)
+- [خدمات مساعد في الرياض](services-msaad-riyadh)
+- [مساعد الإمارات](msaad-uae)
+- [دليل الخدمة على موقع مساعد](guide-service-website-msaad)
+- [خدمات مساعد في دبي](services-msaad-dubai)
+
+
 ---
 [🏠 العودة إلى الفهرس الرئيسي للموسوعة](Home)
