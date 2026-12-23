@@ -9,3 +9,4 @@
 - [مساعد السعودية](msaad-saudi)
 - [صفحة كشف التسربات في مساعد](sfhh-leak-detection-msaad)
 - [دليل الخدمة على موقع مساعد](guide-service-website-msaad)
+- [خدمات مساعد في دبي](services-msaad-dubai)
