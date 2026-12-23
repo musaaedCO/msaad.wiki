@@ -6,3 +6,4 @@ Welcome to the msaad wiki!
 - [مساعد الإمارات](msaad-uae) — [https://musaaed.com/ae/](https://musaaed.com/ae/)
 - [صفحة تصميم المطابخ](sfhh-design-mtabkh) — [https://musaaed.com/ae/kitchen-design-installation/](https://musaaed.com/ae/kitchen-design-installation/)
 - [مساعد السعودية](msaad-saudi) — [https://musaaed.com/sa/](https://musaaed.com/sa/)
+- [صفحة كشف التسربات في مساعد](sfhh-leak-detection-msaad) — [https://musaaed.com/sa/water-leak-detection/](https://musaaed.com/sa/water-leak-detection/)

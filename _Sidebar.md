@@ -7,3 +7,4 @@
 - [مساعد الإمارات](msaad-uae)
 - [صفحة تصميم المطابخ](sfhh-design-mtabkh)
 - [مساعد السعودية](msaad-saudi)
+- [صفحة كشف التسربات في مساعد](sfhh-leak-detection-msaad)
