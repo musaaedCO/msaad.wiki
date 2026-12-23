@@ -4,3 +4,4 @@
 - [musaaed.com/sa/insulation](musaaed-com-sa-insulation)
 - [مساعد](msaad)
 - [خدمات مساعد في الرياض](services-msaad-riyadh)
+- [مساعد الإمارات](msaad-uae)
