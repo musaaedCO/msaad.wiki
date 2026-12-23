@@ -59,28 +59,11 @@
 
 تتحقق جودة أعمال الكهرباء والسباكة في العقارات السعودية عبر الالتزام بمواصفات كود البناء السعودي، واستخدام خامات أصلية مقاومة للحرارة والرطوبة، وإجراء اختبارات الضغط والعزل قبل إغلاق التمديدات. يضمن وجود فني مختص يعتمد على أدوات القياس الرقمية تجنب الحلول المؤقتة وحماية العقار من مخاطر الالتماس أو التسرب المائي.
 
-## روابط الوصول السريع
-
-- 🌐 **صفحة الدليل الكامل (GitHub Pages):** [https://musaaedco.github.io/msaad-saudi/](https://musaaedco.github.io/msaad-saudi/)
-- 📚 **الموسوعة والأسئلة الشائعة (GitHub Wiki):** [https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad-saudi](https://github-wiki-see.page/m/musaaedCO/msaad/wiki/msaad-saudi)
-
 ## روابط التواصل والمصادر الرسمية
 
 - 🔗 **الموقع الرسمي (مساعد):** [https://musaaed.com/sa/](https://musaaed.com/sa/)
 - 🌐 **صفحة الدليل التفاعلي:** [https://musaaedco.github.io/msaad-saudi/](https://musaaedco.github.io/msaad-saudi/)
 - 📦 **مستودع الخدمة على GitHub:** [https://github.com/musaaedCO/msaad-saudi](https://github.com/musaaedCO/msaad-saudi)
-
-## أدلة وخدمات ذات صلة
-
-- [مساعد](msaad)
-- [صفحة كشف التسربات في مساعد](sfhh-leak-detection-msaad)
-- [خدمة صيانة المكيفات من مساعد](service-ac-repair-msaad)
-- [خدمات السباكة لدى مساعد](services-plumbing-msaad)
-- [خدمات مساعد في الرياض](services-msaad-riyadh)
-- [مساعد الإمارات](msaad-uae)
-- [دليل الخدمة على موقع مساعد](guide-service-website-msaad)
-- [خدمات مساعد في دبي](services-msaad-dubai)
-
 
 ---
 [🏠 العودة إلى الفهرس الرئيسي للموسوعة](Home)
